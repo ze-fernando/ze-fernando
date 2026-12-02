@@ -1,66 +1,41 @@
-<div align="center">
+### Olá, eu sou o Zé Fernando
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&pause=1000&color=3776AB&center=true&vCenter=true&width=800&lines=Python+Developer;Backend+%7C+Data+%7C+Automation;Backend+with+Node.js+%7C+.NET+%7C+PHP+%7C+Java+%7C+Rust)](https://git.io/typing-svg)
+**Engenheiro de IA & Fullstack** — ajudo empresas a transformar gargalos operacionais em **sistemas sob medida, agentes de IA e automações** que rodam em produção.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-<br/>
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Celery](https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white)
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
-
-</div>
+Opero no modelo **One-Person Business** através da [**@Zion-codes**](https://github.com/Zion-codes): você fala e decide diretamente com quem arquiteta e constrói a solução, sem camadas de agência.
 
 ---
 
-## ⚙️ Backend
+### Onde gero mais impacto
 
-<div align="center">
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-<br/>
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![Axum](https://img.shields.io/badge/Axum-000000?style=for-the-badge&logo=rust&logoColor=white)
-![Spring](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-
-</div>
-
-## 🎨 Frontend & Mobile
-
-<div align="center">
-
-![SvelteKit](https://img.shields.io/badge/SvelteKit-FF3E00?style=for-the-badge&logo=svelte&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-
-</div>
-
-## 🗄️ Databases & Infra
-
-<div align="center">
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-<br/>
-![Docker](https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
-
-</div>
+- **Sistemas Web & APIs de alta confiabilidade:** backends em **Go** e **TypeScript/Node.js**, frontends em **React / SvelteKit** e bancos **PostgreSQL / Redis**.
+- **Agentes de IA & Automação B2B:** bots operacionais, fluxos com LLMs, extração/processamento de documentos (PDF/fiscal) e integrações entre ferramentas.
+- **Infraestrutura enxuta:** deploy em containers Docker/Linux com foco em previsibilidade e baixo custo operacional.
 
 ---
 
-<div align="center">
+### Projetos & Produtos em andamento
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=ze-fernando&theme=tokyonight&border_radius=12&date_format=j%20M%5B%20Y%5D)](https://git.io/streak-stats)
+> A maior parte dos sistemas de clientes e produtos comerciais fica em repositórios privados na [**@Zion-codes**](https://github.com/Zion-codes). Alguns dos projetos em que atuo hoje:
 
-</div>
+- **Em Dia (`emdia` / ecossistema `finance-*`):** plataforma de gestão financeira pessoal e operacional (API e workers em Go + PWA em TypeScript).
+- **ZionBots:** automação e agentes conversacionais integrados a fluxos de atendimento e operação.
+- **Sistemas Financeiros & Fiscais B2B:** painéis de gestão, processamento de documentos e automações de rotina contábil/administrativa.
+
+---
+
+### Stack principal
+
+- **Linguagens & Frameworks:** Go · TypeScript · Python · React · SvelteKit · Node.js
+- **Dados & Mensageria:** PostgreSQL · Redis · SQLite · RabbitMQ
+- **IA & Infraestrutura:** Agentes/LLMs · Docker · Linux · GitHub Actions
+
+---
+
+### Vamos conversar?
+
+Se você precisa tirar um sistema interno do papel, automatizar processos ou integrar IA na operação da sua empresa:
+
+- **Estúdio / Empresa:** [Zion Codes](https://zioncodes.squareweb.app) (`@Zion-codes`)
+- **LinkedIn:** [linkedin.com/in/ze-fernando](https://www.linkedin.com/in/ze-fernando)
+- **E-mail:** zefernando.dev@gmail.com
